@@ -11,7 +11,7 @@ The idea was to log the investigation and development of a NXP Demo using a 3D p
 
 Over the course of the next few weeks, my mission is to provide my thoughts, steps, and trials (and errors probably) I will have take to have a functional 3D printer engine. Due to time restrictions, we are going to buy a pre-assembled 3D printer kit. Once we have the 3D-printer kit, we'll try out our 3D printer engine and make sure it works. Once the brain works, we can try and build our own 3D-printer from scratch.
 
-![Alt Text](images/20140623_202014.jpg)
+
 
 
 ### Now, first things first -- figuring out the 3D printer controller:
