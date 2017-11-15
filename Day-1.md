@@ -39,7 +39,7 @@ So, I ventured off and found a couple of other open source 3D-printer software t
 
 2) aPrinter --[ ambrop72/aprinter · GitHub ](https://github.com/ambrop72/aprinter) ( It’s not compatible with the Arduino IDE and is linux based so you can download a virtual machine)
 
-I am now messing around with the different options to see if anything compiles and loads onto Teensy 3.1. If you guys find any other 3D-printer software that might work better, please let me know!
+I am now experimenting with the different options to see if anything compiles and loads onto Teensy 3.1. If you guys find any other 3D-printer software that might work better, please let me know!
  
 Tomorrow, I hope to get some software running on the Teensy 3.1. After that, I will try to find stepper motors to see if I can get those moving with Teensy 3.1.
  
