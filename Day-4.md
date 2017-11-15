@@ -43,10 +43,6 @@ I measured the current that the stepper motors were drawing from the 12V power s
 I also posted this on the [PJRC Forum ](https://forum.pjrc.com/threads/26015-3D-Printer-Software-with-Teensy-3-1?p=50006#post50006) as well.. there are a couple of people on there with RAMPS boards who are willing to try a similar setup to mine. Hopefully, I can discuss with them further and figure out what's going on.
 
 
-Tomorrow, the stepper motor investigation continues...
- 
-I also wanted to thank you guys for following along.
- 
-Until next time...
+Tomorrow, the stepper motor investigation continues... Until next time.
 
 Blog Post created by Nikki Verreddigari on Jun 26, 2014
