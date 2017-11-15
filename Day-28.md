@@ -68,8 +68,7 @@ Remember our space invader prints with the original brain?? I took a picture to 
 One of the next things on my agenda is to clean up the Teensy/RAMPS setup...
  
 
- 
-                 Errr.... maybe it should be that I clean up my desk first... nah! 
+Errr.... maybe it should be that I clean up my desk first... nah! 
 
 
 
@@ -82,7 +81,7 @@ I am editing to add some final diagrams I have created:
  
  
  
-![Alt Text](images/rampsBack1.jpgrampsFront.jpg)
+![Alt Text](images/rampsBack1.jpg) ![Alt Text](images/rampsFront.jpg)
  
 
  
