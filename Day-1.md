@@ -31,8 +31,9 @@ Now that we are familiar with the board, we can start looking into the open sour
 
 
 ### Getting Familiar with the 3D Printer firmware:
-The 3D printer firmware is the software that tells the hardware (3D printer) how to move, how much filament to extrude, read from the temperature sensors and so on. Basically, it tells the 3D printer what to do... like go to this (X,Y,Z) coordinate, extrude this much plastic, etc. At first, we were thinking about using this open source 3D-printer software called Marlin. I downloaded the zip file from: ErikZalm/Marlin · GitHub
-I opened the source code in my Arduino IDE and changed the board to Teensy 3.1 and tried to compile. However, I ran into some board configuration errors. It seems like Marlin is compatible with Teensy++ 2.0 but not 3.1. I wanted to get started on something that would already be compatible with the Teensy 3.1 to save time rather than modify existing software to work with Teensy 3.1.
+The 3D printer firmware is the software that tells the hardware (3D printer) how to move, how much filament to extrude, read from the temperature sensors and so on. Basically, it tells the 3D printer what to do... like go to this (X,Y,Z) coordinate, extrude this much plastic, etc. At first, we were thinking about using this open source 3D-printer software called Marlin. I downloaded the zip file from: ErikZalm/Marlin · GitHub.
+
+I opened the source code in my Arduino IDE and changed the board to Teensy 3.1 and tried to compile. However, I ran into some board configuration errors. It seems like Marlin is compatible with Teensy++ 2.0 but not 3.1. I wanted to get started on something that would already be compatible with the Teensy 3.1 to save time.
 
 So, I ventured off and found a couple of other open source 3D-printer software that are already configured for Teensy 3.1:  
 1) Teacup  -- [Traumflug/Teacup_Firmware at teensy3 · GitHub](https://github.com/Traumflug/Teacup_Firmware/tree/teensy3)    (does not use the Arduino libraries but instead uses the IDE as a compile and upload tool)
