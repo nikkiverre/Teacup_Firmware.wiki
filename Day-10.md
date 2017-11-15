@@ -35,7 +35,7 @@ Untitled3.jpg
 ![Alt Text](images/20140707_145926.jpg20140707_150420.jpg20140707_151029.jpg)
              A few mins later... Look at it go!                                                                  Almost there!
 
-![Alt Text](images/20140707_151318.jpg 20140707_152105.jpg)
+![Alt Text](images/20140707_151318.jpg) ![Alt Text](images/20140707_152105.jpg)
                                                                                   All done. Looked kinda promising, huh?           Had some trouble taking it off the printbed...         
                                                                                      
  
