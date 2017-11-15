@@ -28,11 +28,12 @@ Now, it was time to 3D print!!
     1) I loaded the STL file from thingiverse                                                                        2) I sliced the 3D model with Slic3r and it produced G-code for the 3D printer
  
  
-Untitled3.jpg
+![Alt Text](images/Untitled3.jpg)
+
 3) Lastly, I clicked "Heat Printbed" and "Heat Extruder" and "Run Job". The printbed temp was set to 55 degrees Celsius and the extruder temp was set to 200 degrees Celsius
  
  
-![Alt Text](images/20140707_145926.jpg20140707_150420.jpg20140707_151029.jpg)
+![Alt Text](images/20140707_145926.jpg) ![Alt Text](images/20140707_150420.jpg) ![Alt Text](images/20140707_151029.jpg)
              A few mins later... Look at it go!                                                                  Almost there!
 
 ![Alt Text](images/20140707_151318.jpg) ![Alt Text](images/20140707_152105.jpg)
@@ -42,7 +43,7 @@ Untitled3.jpg
 Take 2
 I tried 3D printing this guy for a second time... This time I lowered the Extruder temperature to 195 Celsius from 200 Celsius. And I think it turned out a bit better...
  
-![Alt Text](images/20140707_192959 (1).jpg)  ![Alt Text](images/20140707_193007.jpg)
+![Alt Text](images/20140707_192959(1).jpg)  ![Alt Text](images/20140707_193007.jpg)
  
  
 This was an opportunity to get familiar with Repetier Host with a live working 3D printer and the Ordbot hardware itself -- the quality of the 3D prints it can make and so on... Again, the idea is to replace the brains of the Ordbot with our Teensy 3D printer controller (once it's finished) and see if we can replicate the same process.
