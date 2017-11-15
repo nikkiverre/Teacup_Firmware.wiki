@@ -1,4 +1,7 @@
-![Alt Text](images/des.jpg) Hey guys, hope your weekend was great. Just to refresh your minds... last week, we were able to get the 3D printer Marlin software loaded onto our Teensy3.1 and control the stepper motors using RepetierHost. I think that's pretty good progress for now.
+### Day 6
+
+![Alt Text](images/des.jpg) 
+Just to refresh your minds... last week, we were able to get the 3D printer Marlin software loaded onto our Teensy3.1 and control the stepper motors using RepetierHost. I think that's pretty good progress for now.
 
 I am super excited for the upcoming days because we ordered an assembled Ordbot Hadron 3D printer hardware so that we can test out our Teensy 3D printer controller. I have a feeling my cube is gonna start being a popular hangout... Just so you all know, I like cookies, chocolate, and anything crunchy... just kidding. Anyway, once we test our Teensy brains on the printer and make sure it works pretty well, we can then decide which hardware to build on our own. While I am waiting for all that to happen, I decided to do a bit of research into the available 3D printer designs that are out there and into Repetier Host. 
  
@@ -15,7 +18,7 @@ Tomorrow, hopefully the 3D printer hardware will arrive and I can start getting 
 
 Today, I wanna take some time to write out a few key points about what I learned so far on using Repetier Host, Slic3r, and G codes. I also wanted to provide you with a list of some available 3D modeling tools. While Paul is working on the Marlin software, I decided I would try and explore a couple of different 3D printer open source software in conjunction. I'll talk about this more below. By the way... I didn't get a chance to be at my desk much on Tueday so I decided to combine Tuesday's and Wednesday's blog into one.
  
-Repetier Host
+### Repetier Host
  
 Here are the steps to start 3D printing in Repetier Host:
 1) Connect the printer to Repetier Host
@@ -36,10 +39,10 @@ Here are the steps to start 3D printing in Repetier Host:
  
 You can use the arrows in the Manual tab to control the 3D printer's X Y Z manually. In this manual tab, you can also set the temperature of the extruder and the printbed.
  
-Slic3r
+### Slic3r
 Today, you may use Google Maps if you need to have directions to go somewhere... For a 3D printer, you need a slicing tool that gives the directions to the 3D printer like Google Maps provides for us. Once you have a 3D model loaded into Repetier Host, you need something to "slice" the model into different layers and then the 3D printer prints layer by layer. There are many slicing engines out there and Slic3r is one of them that is already integrated into Repetier Host. It converts a 3D model into G code commands for the 3D printer.
  
-Here are some basic G codes:
+Here are some basic **G codes**:
 1) G1   ---- This command moves the 3D printer in the X Y Z direction you specify
  
 2) G92   ----- This command sets current position to 0. For example,  G92     X0     Y0     Z0     F5000  sets all the X Y Z axes to 0 at the speed of 5000
@@ -51,7 +54,7 @@ Here are some basic G codes:
 This is what the slicing tool generates... it lets the printer know how much filament to extrude, where to fill them, how to move the X, Y, Z axes of the 3D printer -- basically the printing instructions.
  
  
-Some (free) Cool Tools for 3D modeling
+**Some (free) Cool Tools for 3D modeling**
  
 1) 3D Tin - 3DTin by Lagoa
 ![Alt Text](images/Untitled5.jpg)
@@ -90,13 +93,13 @@ I followed the steps on the Github page:
 5) To build: ./build.sh <target> build
 6) To upload: ./build.sh <target> upload
  
-When I ran the command ./build.sh teensy3 install,
-I got the following error in the terminal: Curl : (33) HTTP server doesn't seem to support byte ranges
+When I ran the command **./build.sh teensy3 install,**
+I got the following error in the terminal:** Curl : (33) HTTP server doesn't seem to support byte ranges**
  
 After googling the error and researching, I didn't have much luck so I moved onto Teacup.
  
  
-For Teacup, again, I followed the instructions on the GitHub site:
+### **For Teacup**, again, I followed the instructions on the GitHub site:
  
 1) Install Teensyduino per http://www.pjrc.com/teensy/td_download.html for
     Arduino extentions and arm-none-eabi-gcc compiler and friends
