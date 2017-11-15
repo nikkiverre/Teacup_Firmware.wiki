@@ -44,17 +44,23 @@ Here's what you need to know:
 A)  For calculating the steps per unit for X and Y axis
                
 1. Figure out your stepper motor's steps per revolution
-              ![Alt Text](images/smotor.jpg)
+
+![Alt Text](images/smotor.jpg)
+
 Know the step angle of your stepper motor -- it's usually 0.9 degrees or 1.8 degrees. The Ordbot has 5 NEMA17 1.6 A 1.8 degrees step angle stepper motors
 Once your know the step angle, you divide 360 degrees by that angle -- On mine, it would mean 360/1.8 = 200 steps per revolution.
          
 
 2. Figure out the number of teeth on your pulleys.
-              ![Alt Text](images/MXL_belt_pulley_18T_5mm_bore_top.jpg)
+
+![Alt Text](images/MXL_belt_pulley_18T_5mm_bore_top.jpg)
+
 On the Ordbot, the pulleys have 18 teeth.
  
 3. Figure out the belt pitch -- this is the width of the belt
-                   ![Alt Text](images/ beltpitch.jpg)
+
+![Alt Text](images/ beltpitch.jpg)
+
 The Ordbot has a 2.0 mm belt pitch
  
  
@@ -70,13 +76,15 @@ After using these numbers for STEPS_PER_M_X and Y, the 3D printer still wasn't m
 B)  For calculating the steps per unit for Z axis (if you have threaded rods)
 
 1. Figure out your stepper motor's steps per revolution
-               ![Alt Text](images/smotor.jpg)
+
+![Alt Text](images/smotor.jpg)
+
 Know the step angle of your stepper motor -- it's usually 0.9 degrees or 1.8 degrees. The Ordbot has 5 NEMA17 1.6 A 1.8 degrees step angle stepper motors
 Once your know the step angle, you divide 360 degrees by that angle -- On mine, it would mean 360/1.8 = 200 steps per revolution.
  
 2) Know your Rod Pitch
  
-              ![Alt Text](images/)rod.jpg
+![Alt Text](images/)rod.jpg
  
  
 Putting it all together:
@@ -85,7 +93,8 @@ The number of steps per meter = (steps per revolution / thread pitch) *  1000
  
 Stay tuned... I'll get to calibrating the extruder. As I edit the config file, I'll make sure to include what I've changed in the blogs.
  
-![Alt Text](images/dontknow.jpg
+![Alt Text](images/dontknow.jpg)
+
 If you don't happen to know the specs for th)e pulleys or motors, you can always eyeball the numbers. For example, start with some number (say 40000 for your STEPS_PER_M_X) and then tell the X axis to move 10 mm and measure how much it actually moved. If it moved more than 10 mm, lower your STEPS_PER_M_X number and if it moved less than 10 mm, make your STEPS_PER_M_X number higher and so on. Adjust your numbers based on how much it moved or didn't move.
  
 Next week, time to 3D print!!!!
