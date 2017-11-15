@@ -41,7 +41,7 @@ So, anyway Paul has a sample program on his site: [Stepper Arduino Library, conn
 ![Alt Text](images/wd.png)
 
 
-Having only the Teensy, the stepper driver, and the stepper motor hooked up... sure enough, ### we see the stepper motor moving!
+Having only the Teensy, the stepper driver, and the stepper motor hooked up... sure enough,  ****we see the stepper motor moving!****
 ![Alt Text](images/20140624_190251.jpg)
 
 
