@@ -13,9 +13,9 @@ I initially noticed that I needed to make changes to 3 files: config.h, pins.h, 
  
 
 
-After making the changes, I tried to compile in the Arduino IDE and it still didn't compile. I realized there's more to modify than I initially thought. The code was intended for Arduino Mega 2560 and is heavily dependent on that. So, lucky for us, I was able to get in touch with a smart man named Paul Stoffregen. Paul is the creator of the Teensy board and he has a lot of experience with porting over code to work with the Teensy board. Here's more information about Paul: About Paul, Robin, and PJRC.COM. I posted a thread on his Forum, if you would like to follow. Turns out there were a few other users who were interested in porting over Marlin to Teensy 3.1 and were eager to help!
+After making the changes, I tried to compile in the Arduino IDE and it still didn't compile. I realized there's more to modify than I initially thought. The code was intended for Arduino Mega 2560 and is heavily dependent on that. So, lucky for us, I was able to get in touch with a smart man named Paul Stoffregen. Paul is the creator of the Teensy board and he has a lot of experience with porting over code to work with the Teensy board. Here's more information about Paul: [About Paul and PJRC](https://www.pjrc.com/about/about_us.html). I posted a thread on his Forum, if you would like to follow. Turns out there were a few other users who were interested in porting over Marlin to Teensy 3.1 and were eager to help!
  
-Paul got the Marlin code to compile on the Teensy 3.1, here's his version of Marlin to work with Teensy 3.1: PaulStoffregen/Marlin · GitHub. He changed the code to use Kinetix Flex Timer instead of the AVR timer and changed the pin configurations for the Teensy. But there's still a bit of work to do to finish porting completely.
+**Paul got the Marlin code to compile on the Teensy 3.1, here's his version of Marlin to work with Teensy 3.1: [PaulStoffregen/Marlin · GitHub](https://github.com/PaulStoffregen/Marlin). He changed the code to use Kinetix Flex Timer instead of the AVR timer and changed the pin configurations for the Teensy. But there's still a bit of work to do to finish porting completely.**
 
 
 **Baby  Tests:**
@@ -36,7 +36,7 @@ However, the stepper motor was not moving. The problem with the RAMPS board is t
 
 There's no labeling on the back and it's hard to say what the pins are from looking at the schematic: http://reprap.org/mediawiki/images/f/f6/RAMPS1.4schematic.png
 
-So, anyway Paul has a sample program on his site: Stepper Arduino Library, connecting Stepper Motors to Teensy. We followed this wiring diagram Pololu - A4988 Stepper Motor Driver Carrier, Black Edition from the stepper driver's site.
+So, anyway Paul has a sample program on his site: [Stepper Arduino Library, connecting Stepper Motors to Teensy](https://www.pjrc.com/teensy/td_libs_AccelStepper.html). I followed this wiring diagram Pololu - A4988 Stepper Motor Driver Carrier, Black Edition from the stepper driver's site - https://www.pololu.com/product/2128
 
 ![Alt Text](images/wd.png)
 
@@ -45,7 +45,7 @@ Having only the Teensy, the stepper driver, and the stepper motor hooked up... s
 ![Alt Text](images/20140624_190251.jpg)
 
 
-And when we added the RAMPS board back in and ran the same sample program as above, that's when it happened... the tragic death of Teensy. But there's extra Teensy boards, so it's all good.
+And when we added the RAMPS board back in and ran the same sample program as above, that's when it happened... the tragic death of Teensy. But there are extra Teensy boards, so it's all good.
 
 
  
