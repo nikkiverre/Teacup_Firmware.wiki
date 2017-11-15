@@ -32,7 +32,7 @@ I plugged in my teensy and ran Paul's modified version of Marlin and no more com
 
 The stepper driver and the stepper motor are hooked up to the RAMPS board. In order to see the stepper motor moving, we need to have the 'X step' and 'X dir' pins of the Teensy hooked up to the 'Step' and 'Direction' pins of the stepper driver, which is on the RAMPS board. By the way, RAMPS stands for RepRap Arduino Mega Pololu Shield. Here's more about the RAMPS board: http://reprap.org/wiki/RAMPS_1.4#Shield_Assembly
 
-However, the stepper motor was not moving. The problem with the RAMPS board is this: ![Alt Text](ramps6.jpg)
+However, the stepper motor was not moving. The problem with the RAMPS board is this: ![Alt Text](ramps.jpg)
 
 There's no labeling on the back and it's hard to say what the pins are from looking at the schematic: http://reprap.org/mediawiki/images/f/f6/RAMPS1.4schematic.png
 
