@@ -24,7 +24,7 @@ Once I chose the right baud rate, the 3D printer was responding to the move comm
  
 Now, it was time to 3D print!!
  
-![Alt Text](images/Untitled (1).jpg)  ![Alt Text](images/Untitled2.jpg)
+![Alt Text](images/Untitled1.jpg)  ![Alt Text](images/Untitled2.jpg)
     1) I loaded the STL file from thingiverse                                                                        2) I sliced the 3D model with Slic3r and it produced G-code for the 3D printer
  
  
