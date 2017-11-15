@@ -59,7 +59,7 @@ On the Ordbot, the pulleys have 18 teeth.
  
 3. Figure out the belt pitch -- this is the width of the belt
 
-![Alt Text](images/ beltpitch.jpg)
+![Alt Text](images/beltpitch.jpg)
 
 The Ordbot has a 2.0 mm belt pitch
  
@@ -84,7 +84,7 @@ Once your know the step angle, you divide 360 degrees by that angle -- On mine, 
  
 2) Know your Rod Pitch
  
-![Alt Text](images/)rod.jpg
+![Alt Text](images/rod.jpg)
  
  
 Putting it all together:
