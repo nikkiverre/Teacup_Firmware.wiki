@@ -43,7 +43,7 @@ Now, it was time to 3D print!!
 Take 2
 I tried 3D printing this guy for a second time... This time I lowered the Extruder temperature to 195 Celsius from 200 Celsius. And I think it turned out a bit better...
  
-![Alt Text](images/20140707_192959+ (1).jpg)  ![Alt Text](images/20140707_193007.jpg)
+![Alt Text](images/20140707_192959+(1).jpg)  ![Alt Text](images/20140707_193007.jpg)
  
  
 This was an opportunity to get familiar with Repetier Host with a live working 3D printer and the Ordbot hardware itself -- the quality of the 3D prints it can make and so on... Again, the idea is to replace the brains of the Ordbot with our Teensy 3D printer controller (once it's finished) and see if we can replicate the same process.
