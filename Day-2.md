@@ -9,7 +9,7 @@ R.I.P Teensy.... Just when I was gettin attached to this little guy, he's toast.
 I spent some time researching the different types of software we can use for our 3D printer engine. I decided to move forward with the Marlin code because it is more stable and has more features than the Teacup and aPrinter software that I mentioned yesterday.
 ![Alt Text](images/teensy31_front_pinout.png)
  
-I initially noticed that I needed to make changes to 3 files: config.h, pins.h, and fastio.h. I managed to change the pin configurations in pins.h by using this handy pinout diagram (to the right) on the Teensy's website:  Teensy 3.1: New Features.
+I initially noticed that I needed to make changes to 3 files: config.h, pins.h, and fastio.h. I managed to change the pin configurations in pins.h by using this handy pinout diagram (to the right) on the Teensy's website:  [Teensy 3.1: New Features.](https://www.pjrc.com/teensy/teensy31.html)
  
 
 
@@ -32,8 +32,7 @@ I plugged in my teensy and ran Paul's modified version of Marlin and no more com
 
 **The stepper driver and the stepper motor are hooked up to the RAMPS board. In order to see the stepper motor moving, we need to have the 'X step' and 'X dir' pins of the Teensy hooked up to the 'Step' and 'Direction' pins of the stepper driver, which is on the RAMPS board.** By the way, RAMPS stands for RepRap Arduino Mega Pololu Shield. Here's more about the RAMPS board: http://reprap.org/wiki/RAMPS_1.4#Shield_Assembly
 
-However, the stepper motor was not moving. The problem with the RAMPS board is this:
-![Alt Text](images/ramps.jpg)
+However, the stepper motor was not moving. The problem with the RAMPS board is this: ![Alt Text](images/ramps.jpg)
 
 There's no labeling on the back and it's hard to say what the pins are from looking at the schematic: http://reprap.org/mediawiki/images/f/f6/RAMPS1.4schematic.png
 
@@ -42,7 +41,7 @@ So, anyway Paul has a sample program on his site: [Stepper Arduino Library, conn
 ![Alt Text](images/wd.png)
 
 
-Having only the Teensy, the stepper driver, and the stepper motor hooked up... sure enough, we see the stepper motor moving!
+Having only the Teensy, the stepper driver, and the stepper motor hooked up... sure enough, ### we see the stepper motor moving!
 ![Alt Text](images/20140624_190251.jpg)
 
 
