@@ -1,6 +1,7 @@
 Not too many updates for today...
  
-Testing
+**Testing**
+
 I have attached a reference document that includes the pin outs and schematics of the RAMPS board, Teensy 3.1, stepper driver, and stepper motors (should be able to find it at the bottom).
 So anyway, I continued testing the stepper motors from yesterday and still no luck...
  
