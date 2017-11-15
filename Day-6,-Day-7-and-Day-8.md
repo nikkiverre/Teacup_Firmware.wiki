@@ -74,8 +74,8 @@ I started looking into Teacup and aPrinter again. I spent a few hours downloadin
  
 Here's a refresher:
      
-1)     Teacup  -- Traumflug/Teacup_Firmware at teensy3 · GitHub    (does not use the Arduino libraries but instead uses the IDE as a compile and upload tool)
-2)     aPrinter -- ambrop72/aprinter · GitHub  ( It’s not compatible with the Arduino IDE and is linux based so you can download a virtual machine)
+1) Teacup  -- Traumflug/Teacup_Firmware at teensy3 · GitHub    (does not use the Arduino libraries but instead uses the IDE as a compile and upload tool)
+2) aPrinter -- ambrop72/aprinter · GitHub  ( It’s not compatible with the Arduino IDE and is linux based so you can download a virtual machine)
  
  
 After downloading the firmware from GitHub... I downloaded VMware from: VMware Player - Free download and software reviews - CNET Download.com. You need to download a linux .iso image: Download Ubuntu Desktop | Download | Ubuntu You don't need to unzip the file.
@@ -98,7 +98,7 @@ I followed the steps on the Github page:
 When I ran the command **./build.sh teensy3 install,**
 I got the following error in the terminal: Curl : (33) HTTP server doesn't seem to support byte ranges
  
-After googling the error and researching, I didn't have much luck so I moved onto Teacup.
+I moved onto Teacup.
  
  
 ### **For Teacup**, again, I followed the instructions on the GitHub site:
