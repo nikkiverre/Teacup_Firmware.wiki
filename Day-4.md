@@ -14,7 +14,7 @@ I wanted to take a moment and explain the setup a bit more clearly and maybe you
 But a couple of things to check out first:
  
 1) For those who are not familiar, if you want to print something with a 3D printer, one of the ways is that you need to create a 3D model of the thing you wish to print by using a Computer Aided Design (CAD) tool. That 3D model is then translated into an STL file and is sent to the 3D printer. But lucky for us, there are many free sites on the web that offer pre-made 3D models and STL files. One of those sites is called [Thingiverse - Digital Designs for Physical Objects](https://www.thingiverse.com/), where you can find pre-made models made by other users. All you need to do is download the stl files and print.
-thingiverse.jpg
+![Alt Text](images/thingiverse.jpg)
  
 You can find pre-made 3D models for cell phone cases, boxes, T-rex skulls, jewelry, jump ropes, and even 3D printer parts so you can make more 3D printers... the list goes on. I would recommend checking it out, it's pretty fun to look through all the cool 3D models that people are making.
  
