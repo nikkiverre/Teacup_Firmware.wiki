@@ -56,24 +56,26 @@ This is what the slicing tool generates... it lets the printer know how much fil
  
 **Some (free) Cool Tools for 3D modeling**
  
-1) 3D Tin - 3DTin by Lagoa
+1) **3D Tin** - 3DTin by Lagoa
 ![Alt Text](images/Untitled5.jpg)
 Here is a 3D modeling tool that you don't even need to download anything, just open it up in your browser! Start modeling and click export at the top and download the STL file to your desktop and starting printing.
  
-2) Blender - Download - blender.org - Home of the Blender project - Free and Open 3D Creation Software
+2) **Blender** - Download - blender.org - Home of the Blender project - Free and Open 3D Creation Software
 
-3) SketchUp - SketchUp Make 2014 - Download -- This is pretty cool because it is integrated with Google Maps!
+3) **SketchUp** - SketchUp Make 2014 - Download -- This is pretty cool because it is integrated with Google Maps!
 
-4) FreeCAD - FreeCAD: An Open Source parametric 3D CAD modeler
+4) **FreeCAD **- FreeCAD: An Open Source parametric 3D CAD modeler
 
 
  
-Teacup and aPrinter
+### Teacup and aPrinter:
+
 I started looking into Teacup and aPrinter again. I spent a few hours downloading and trying to run but didn't have much luck yet. But I need to keep working on it.
  
 Here's a refresher:
-     1)     Teacup  -- Traumflug/Teacup_Firmware at teensy3 · GitHub    (does not use the Arduino libraries but instead uses the IDE as a compile and upload tool)
-     2)     aPrinter -- ambrop72/aprinter · GitHub  ( It’s not compatible with the Arduino IDE and is linux based so you can download a virtual machine)
+     
+1)     Teacup  -- Traumflug/Teacup_Firmware at teensy3 · GitHub    (does not use the Arduino libraries but instead uses the IDE as a compile and upload tool)
+2)     aPrinter -- ambrop72/aprinter · GitHub  ( It’s not compatible with the Arduino IDE and is linux based so you can download a virtual machine)
  
  
 After downloading the firmware from GitHub... I downloaded VMware from: VMware Player - Free download and software reviews - CNET Download.com. You need to download a linux .iso image: Download Ubuntu Desktop | Download | Ubuntu You don't need to unzip the file.
@@ -94,7 +96,7 @@ I followed the steps on the Github page:
 6) To upload: ./build.sh <target> upload
  
 When I ran the command **./build.sh teensy3 install,**
-I got the following error in the terminal:** Curl : (33) HTTP server doesn't seem to support byte ranges**
+I got the following error in the terminal: Curl : (33) HTTP server doesn't seem to support byte ranges
  
 After googling the error and researching, I didn't have much luck so I moved onto Teacup.
  
