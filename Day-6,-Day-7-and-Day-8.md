@@ -69,7 +69,7 @@ Here is a 3D modeling tool that you don't even need to download anything, just o
 
 3) **SketchUp** - [SketchUp Make 2014 - Download](https://sketchup-make.en.softonic.com/) -- This is pretty cool because it is integrated with Google Maps!
 
-4) **FreeCAD **- [FreeCAD: An Open Source parametric 3D CAD modeler](http://freecadweb.org/)
+4) **FreeCAD** - [FreeCAD: An Open Source parametric 3D CAD modeler](http://freecadweb.org/)
 
 
  
