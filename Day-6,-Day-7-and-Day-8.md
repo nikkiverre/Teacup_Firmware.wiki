@@ -4,12 +4,17 @@
 Just to refresh your minds... last week, we were able to get the 3D printer Marlin software loaded onto our Teensy3.1 and control the stepper motors using RepetierHost. I think that's pretty good progress for now.
 
 I am super excited for the upcoming days because we ordered an assembled Ordbot Hadron 3D printer hardware so that we can test out our Teensy 3D printer controller. I have a feeling my cube is gonna start being a popular hangout... Just so you all know, I like cookies, chocolate, and anything crunchy... just kidding. Anyway, once we test our Teensy brains on the printer and make sure it works pretty well, we can then decide which hardware to build on our own. While I am waiting for all that to happen, I decided to do a bit of research into the available 3D printer designs that are out there and into Repetier Host. 
- 
- 
- 
- 
- 
+
 Tomorrow, hopefully the 3D printer hardware will arrive and I can start getting to know it.
+
+***
+
+ 
+ 
+ 
+ 
+ 
+
 
 
 
@@ -56,15 +61,15 @@ This is what the slicing tool generates... it lets the printer know how much fil
  
 **Some (free) Cool Tools for 3D modeling**
  
-1) **3D Tin** - 3DTin by Lagoa
+1) **3D Tin** - [3DTin by Lagoa](http://www.3dtin.com/)
 ![Alt Text](images/Untitled5.jpg)
 Here is a 3D modeling tool that you don't even need to download anything, just open it up in your browser! Start modeling and click export at the top and download the STL file to your desktop and starting printing.
  
-2) **Blender** - Download - blender.org - Home of the Blender project - Free and Open 3D Creation Software
+2) **Blender** - [Download - blender.org - Home of the Blender project - Free and Open 3D Creation Software](http://www.blender.org/download/)
 
-3) **SketchUp** - SketchUp Make 2014 - Download -- This is pretty cool because it is integrated with Google Maps!
+3) **SketchUp** - [SketchUp Make 2014 - Download](https://sketchup-make.en.softonic.com/) -- This is pretty cool because it is integrated with Google Maps!
 
-4) **FreeCAD **- FreeCAD: An Open Source parametric 3D CAD modeler
+4) **FreeCAD **- [FreeCAD: An Open Source parametric 3D CAD modeler](http://freecadweb.org/)
 
 
  
@@ -74,28 +79,35 @@ I started looking into Teacup and aPrinter again. I spent a few hours downloadin
  
 Here's a refresher:
      
-1) Teacup  -- Traumflug/Teacup_Firmware at teensy3 · GitHub    (does not use the Arduino libraries but instead uses the IDE as a compile and upload tool)
-2) aPrinter -- ambrop72/aprinter · GitHub  ( It’s not compatible with the Arduino IDE and is linux based so you can download a virtual machine)
+1) Teacup  -- [Traumflug/Teacup_Firmware at teensy3 · GitHub ](https://github.com/Traumflug/Teacup_Firmware/tree/teensy3)   (does not use the Arduino libraries but instead uses the IDE as a compile and upload tool)
+2) aPrinter -- [ambrop72/aprinter · GitHub](https://github.com/ambrop72/aprinter)  ( It’s not compatible with the Arduino IDE and is linux based so you can download a virtual machine)
  
  
-After downloading the firmware from GitHub... I downloaded VMware from: VMware Player - Free download and software reviews - CNET Download.com. You need to download a linux .iso image: Download Ubuntu Desktop | Download | Ubuntu You don't need to unzip the file.
+After downloading the firmware from GitHub... I downloaded VMware from: [VMware Player - CNET Download](http://download.cnet.com/VMware-Player/3000-2094_4-10470784.html). You also need to download a linux .iso image: [Download Ubuntu Desktop | Download | Ubuntu](https://www.ubuntu.com/download/desktop). You don't need to unzip the file.
  
 ![Alt Text](images/Untitled.jpg)
  
-After setting up my VMware, I downloaded java using this command in the terminal: sudo apt-get install openjdk-6-jdk and sudo apt-get isntall curl
+After setting up my VMware, I downloaded java using this command in the terminal:
+
+> sudo apt-get install openjdk-6-jdk and sudo apt-get isntall curl
  
-I downloaded the Arduino IDE. Run arduino in the terminal to open up the IDE. Now we need to add Teensyduino on the IDE to work with our Teensy 3.1 just like we did in Windows. Download teensyduino and change the permissions of the file in the terminal: chmod 755 teensyduino.32bit and run it: ./teensyduino.32bit
+I downloaded the Arduino IDE. Run arduino in the terminal to open up the IDE. Now we need to add Teensyduino on the IDE to work with our Teensy 3.1 just like we did in Windows. Download teensyduino and change the permissions of the file in the terminal: > chmod 755 teensyduino.32bit 
+and run it:>  ./teensyduino.32bit
  
 I followed the steps on the Github page:
 1) Find the target name you need to use. The basic supported targets are melzi, ramps13, rampsfd, radds, teensy, 4pi. You can find more in config/targets.sh, including variants of those targets mentioned, as well as targets in development. You may have to adjust some variables in the target definition.
 2) Locate the main source file corresponding to the target, which is main/aprinter-SOURCE.cpp. Here, SOURCE defaults to the target name if it is not defined in the target definition.
 3) Examine the main file and adapt it to your liking.
-4) To install the toolchain and other dependnecies: ./build.sh <target> install
+4) To install the toolchain and other dependnecies: > ./build.sh <target> install
     Note that for AVR, you will still need avrdude preinstalled.
-5) To build: ./build.sh <target> build
-6) To upload: ./build.sh <target> upload
+5) To build: 
+> ./build.sh <target> build
+6) To upload: 
+> ./build.sh <target> upload
  
-When I ran the command **./build.sh teensy3 install,**
+When I ran the command 
+> ./build.sh teensy3 install
+
 I got the following error in the terminal: Curl : (33) HTTP server doesn't seem to support byte ranges
  
 I moved onto Teacup.
