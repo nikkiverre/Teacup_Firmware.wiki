@@ -18,15 +18,15 @@
 
 [Day 11](https://github.com/nikkiverre/Teacup_Firmware/wiki/Day-11)
 
-[Day 12 and Day 13](https://github.com/nikkiverre/Teacup_Firmware/wiki/Day-12-and-Day-13)
+[Day 12 and Day 13](https://github.com/nikkiverre/Teacup_Firmware/wiki/Day-12-13)
 
-[Day 14 and Day 15](https://github.com/nikkiverre/Teacup_Firmware/wiki/Day-14-and-Day-15)
+[Day 14 and Day 15](https://github.com/nikkiverre/Teacup_Firmware/wiki/Day-14-15)
 
 [Day 16](https://github.com/nikkiverre/Teacup_Firmware/wiki/Day-16)
 
 [Day 17](https://github.com/nikkiverre/Teacup_Firmware/wiki/Day-17)
 
-[Day 18 and Day 19](https://github.com/nikkiverre/Teacup_Firmware/wiki/Day-18-and-Day-19)
+[Day 18 and Day 19](https://github.com/nikkiverre/Teacup_Firmware/wiki/Day-18-19)
 
 [Day 20 and Day 21](https://github.com/nikkiverre/Teacup_Firmware/wiki/Day-20-and-Day-21)
 
