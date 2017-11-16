@@ -31,6 +31,7 @@ As a reminder, here is a reference for the Pololu stepper drivers we are using: 
 ![Alt Text](images/microstep.jpg)
 
 In the picture below, I've highlighted where you can find MS1, MS2, and MS3 on the RAMPS board. For example, if you want quarter microstepping, just place a jumper on MS2 for the respective stepper driver on the RAMPS.
+
 ![Alt Text](images/ms1.jpg)
 
 The original brain that came with the Ordbot used 1/16 microstep which is why I noticed yesterday that the old movement was a lot smoother than the Teensy/Teacup movement. Well, now it was about to get fixed. Teacup doesn't allow you to go above 40,000 steps per meter. So, we went with quarter Stepping. So remember the calculation from my last blog??
