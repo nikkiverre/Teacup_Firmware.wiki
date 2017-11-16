@@ -21,23 +21,27 @@ I calibrated the thermistors using the guide provided in **ThermistorTable.h**:
 There is a script called **TemperatureLookup.py** which generates a thermistor lookup table. It will look something like this:
 
 `./createTemperatureLookup.py --r0=100000 --t0=25 --r1=0 --r2=4555 --beta=4092 --max-adc=1023`
+
+***
   
-where
+### where
 
-  r0=... thermistor rating where # is the ohm rating of the thermistor at t0 (eg: 10K = 10000)
+  _r0=... thermistor rating where # is the ohm rating of the thermistor at t0 (eg: 10K = 10000)_
 
-  t0=... thermistor temp rating where # is the temperature in Celsuis to get r0 (from your datasheet)
+  _t0=... thermistor temp rating where # is the temperature in Celsuis to get r0 (from your datasheet)_
 
-  beta=... thermistor beta rating.  see http://reprap.org/bin/view/Main/MeasuringThermistorBeta
+  _beta=... thermistor beta rating.  see http://reprap.org/bin/view/Main/MeasuringThermistorBeta_
 
-  r1=... R1 rating where # is the ohm rating of R1 (eg: 10K = 10000)
+  _r1=... R1 rating where # is the ohm rating of R1 (eg: 10K = 10000)_
 
-  r2=... R2 rating where # is the ohm rating of R2 (eg: 10K = 10000)
+  _r2=... R2 rating where # is the ohm rating of R2 (eg: 10K = 10000)_
 
-  num-temps=... the number of temperature points to calculate (default: 20)
+  _num-temps=... the number of temperature points to calculate (default: 20)_
 
-  max-adc=... the max ADC reading to use. if you use R1, it limits the top value for the thermistor circuit, and thus the possible range of ADC values
+  _max-adc=... the max ADC reading to use. if you use R1, it limits the top value for the thermistor circuit, and thus the possible range of ADC values_
  
+***
+
   In the **config file**, I configured the extruder temperature sensor like this:
 
   `DEFINE_TEMP_SENSOR(extruder,  TT_THERMISTOR,  AIO0,   THERMISTOR_EXTRUDER)`
