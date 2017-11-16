@@ -102,7 +102,9 @@ I followed the steps on the Github page:
 1) Find the target name you need to use. The basic supported targets are melzi, ramps13, rampsfd, radds, teensy, 4pi. You can find more in config/targets.sh, including variants of those targets mentioned, as well as targets in development. You may have to adjust some variables in the target definition.
 2) Locate the main source file corresponding to the target, which is main/aprinter-SOURCE.cpp. Here, SOURCE defaults to the target name if it is not defined in the target definition.
 3) Examine the main file and adapt it to your liking.
-4) To install the toolchain and other dependnecies: > ./build.sh <target> install
+4) To install the toolchain and other dependnecies: 
+> ./build.sh <target> install
+    
     Note that for AVR, you will still need avrdude preinstalled.
 5) To build: 
 > ./build.sh <target> build
