@@ -1,6 +1,7 @@
 ![Alt Text](images/20140707_152354.jpg)
  
 So this little guy might not be the most precious thing in the world  but he sure has a lot of personality, don't ya think...?
+
 ![Alt Text](images/20140707_163638.jpg)
 
      
