@@ -39,10 +39,12 @@ Now, it was time to 3D print!!
  
 A few mins later... Look at it go!                                                                  
 
-Almost there!
+
 
 ![Alt Text](images/20140707_151318.jpg) ![Alt Text](images/20140707_152105.jpg)
-                                                                                  All done. Looked kinda promising, huh?           Had some trouble taking it off the printbed...         
+Almost there!                                                                                  
+
+All done. Looked kinda promising, huh?           Had some trouble taking it off the printbed...         
                                                                                      
  
 ### Take 2
