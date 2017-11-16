@@ -14,7 +14,6 @@ updated it on GitHub.
 
 
 2. The axes were moving in the opposite directions of the endstops.
-
 I inverted the logic in the software. **In the config file, you should see a {X,Y,Z}_INVERT_MIN. Make sure to enable that AND the {X,Y,Z}_MIN_PIN if you want to invert the logic.** You have to define your MIN_PIN and then you can choose to invert them or not based on how you wired your switches (active low or active high). In my case I wired them active high, so I had to invert that logic.
 
 Next week, I'll be participating in a summer camp program and I am not sure how much time I'll have to work but I'll do as time permits. On to the thermistor calibration!
