@@ -35,7 +35,7 @@ Extrude through a Wades' 10:43 with a M8 hobbed bolt:
 >**E**      200 * 1 * 4 * 43/10 / (8 * 3.14159) * 1000 = 136873.4
 >        mm/m / (mm/rev ext) (rev mot/rev ext) step/revmot
 >
->**E **     1000 / (8 * 3.14159) * 43/10 * 200 * 4 = 136873.4
+>**E**     1000 / (8 * 3.14159) * 43/10 * 200 * 4 = 136873.4
 
  
 In the config file, you will also see:
@@ -77,7 +77,7 @@ The Ordbot has a 2.0 mm belt pitch
  
 ### Now, we can put it together
  
->  The number of steps per meter = (steps per revolution / number of pulley teeth / belt pitch) *  1000
+>  The number of steps per meter = (steps per revolution / # of pulley teeth / belt pitch) *  1000
 >
 >  =  (200 / 18 / 2.0) * 1000
 >
