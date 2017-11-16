@@ -13,7 +13,7 @@ After these changes the code compiled and I loaded it on to the Teensy 3.1.
  
 
 
-    Remember this setup? 
+Remember this setup? 
  
 ![Alt Text](images/teensyrip2.jpg)
 
