@@ -105,7 +105,7 @@ I followed the steps on the Github page:
 4) To install the toolchain and other dependnecies: 
 > ./build.sh <target> install
     
-    Note that for AVR, you will still need avrdude preinstalled.
+** Note** that for AVR, you will still need avrdude preinstalled.
 5) To build: 
 > ./build.sh <target> build
 6) To upload: 
@@ -137,6 +137,7 @@ After making the make file, I opened the project in the Arduino IDE and tried to
 
 
 And it's the 4th of July weekend! Enjoy the fireworks and I hope you have a safe and happy fourth of July!
+
 ![Alt Text](images/austin4th.jpg)
  
  
