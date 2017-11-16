@@ -1,6 +1,6 @@
    Hey guys, just wanted to give a few updates!
  
-![Alt Text](images/20140807_103404.jpg) ![Alt Text](images/20140805_160955.jpg)
+![Alt Text](images/20140807_103404.jpg) 
  
 ![Alt Text](images/20140805_160658.jpg)
 
@@ -24,6 +24,7 @@ After doing hours of experimentation, I finally got teensy/teacup 3d printer to 
 
  
 ![Alt Text](images/20140804_122118+(1).jpg)
+
 What do you think of how the Ordbot looks these days...? I know it looks a bit messy but I plan on cleaning it up 
 
 A couple of links I've been using and are useful:
