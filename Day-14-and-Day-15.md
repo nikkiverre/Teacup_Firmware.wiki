@@ -15,6 +15,7 @@ I began the process of switching out the Ordbot's controller with our Teensy 3.1
  
 Here is a super useful and awesome diagram I found on http://reprap.org/wiki/RAMPS_1.4
 ![Alt Text](images/ramps1.4.jpg)
+
 Here's a pin out I made for our Teensy 3.1 using Paul's original pin out from PJRC:
  
 ![Alt Text](images/teesnypinout.jpg)
