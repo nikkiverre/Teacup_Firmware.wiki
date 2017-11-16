@@ -91,8 +91,12 @@ After setting up my VMware, I downloaded java using this command in the terminal
 
 > sudo apt-get install openjdk-6-jdk and sudo apt-get isntall curl
  
-I downloaded the Arduino IDE. Run arduino in the terminal to open up the IDE. Now we need to add Teensyduino on the IDE to work with our Teensy 3.1 just like we did in Windows. Download teensyduino and change the permissions of the file in the terminal: > chmod 755 teensyduino.32bit 
-and run it:>  ./teensyduino.32bit
+I downloaded the Arduino IDE. Run arduino in the terminal to open up the IDE. Now we need to add Teensyduino on the IDE to work with our Teensy 3.1 just like we did in Windows. Download teensyduino and change the permissions of the file in the terminal: 
+> chmod 755 teensyduino.32bit 
+
+and run it:
+
+>  ./teensyduino.32bit
  
 I followed the steps on the Github page:
 1) Find the target name you need to use. The basic supported targets are melzi, ramps13, rampsfd, radds, teensy, 4pi. You can find more in config/targets.sh, including variants of those targets mentioned, as well as targets in development. You may have to adjust some variables in the target definition.
