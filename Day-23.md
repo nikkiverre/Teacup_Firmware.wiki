@@ -22,9 +22,8 @@ There is a script called **TemperatureLookup.py** which generates a thermistor l
 
 `./createTemperatureLookup.py --r0=100000 --t0=25 --r1=0 --r2=4555 --beta=4092 --max-adc=1023`
 
-***
   
-### where
+**where:**
 
   _r0=... thermistor rating where # is the ohm rating of the thermistor at t0 (eg: 10K = 10000)_
 
