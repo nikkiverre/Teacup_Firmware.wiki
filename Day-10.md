@@ -25,7 +25,9 @@ Once I chose the right baud rate, the 3D printer was responding to the move comm
 Now, it was time to 3D print!!
 
 1) I loaded the STL file from thingiverse       
-![Alt Text](images/repetier1.jpg) 2) I sliced the 3D model with Slic3r and it produced G-code for the 3D printer ![Alt Text](images/Untitled2.jpg)
+![Alt Text](images/repetier1.jpg) 
+
+2) I sliced the 3D model with Slic3r and it produced G-code for the 3D printer ![Alt Text](images/Untitled2.jpg)
                                                                  
 
 3) Lastly, I clicked "Heat Printbed" and "Heat Extruder" and "Run Job". The printbed temp was set to 55 degrees Celsius and the extruder temp was set to 200 degrees Celsius
@@ -33,11 +35,11 @@ Now, it was time to 3D print!!
 ![Alt Text](images/Untitled3.jpg)
 
 
- 
+ A few mins later... Look at it go!           
  
 ![Alt Text](images/20140707_145926.jpg) ![Alt Text](images/20140707_150420.jpg) ![Alt Text](images/20140707_151029.jpg)
  
-A few mins later... Look at it go!                                                                  
+                                                       
 
 
 
