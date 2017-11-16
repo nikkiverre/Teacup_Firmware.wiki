@@ -1,13 +1,15 @@
 Have you guys ever wondered what the flu virus looks like or what it feels like to hold a human brain? Well check this out http://3dprint.nih.gov/ ...I found this website that was launched by the National Institutes of Health and it has so many free 3D models related to Science and medical data. You can find a free 3D model of a hemoglobin, the West Nile virus, a shoulder, or a foot, you name it.
 
 ![Alt Text](images/brain.jpg)  ![Alt Text](images/flu.jpg)
-![Alt Text](images/down.jpg) How cool is that?!? I have a feeling kids in the future are gonna have a whole new way of learning Science in schools... All you have to do is choose what you want and click download and print.  Maybe for my next 3D print, I'll print the lumbar spine.
+![Alt Text](images/down.jpg) 
+
+How cool is that?!? I have a feeling kids in the future are gonna have a whole new way of learning Science in schools... All you have to do is choose what you want and click download and print.  Maybe for my next 3D print, I'll print the lumbar spine.
  
  
 So anyway... today, I experimented with some settings in Repetier Host and it printed so much better than yesterday!
 
 
-3D Printing and Testing
+### 3D Printing and Testing
 
 Here are the settings I changed to get it 3D printing a lot better than yesterday. If look under the Slicer tab, you should see a "Configure" button and that's where these settings are.
  
@@ -38,8 +40,8 @@ The Feedrate is the rate at which the print head moves and the Flowrate is rate 
 
 After a little bit of more fine tuning, we can start taking the existing controller out and start attaching our own Teensy 3.1 3D printer controller.
  
- 
-Getting Teacup to compile
+
+**Getting Teacup to compile**
  
 Unfortunately, I didn't have as much time as I would have liked to work on this today. I decided to ditch Arduino IDE for compiling and chose the terminal instead.
  
@@ -49,6 +51,6 @@ Then I got an error that ATOMIC_END was undeclared. I tracked it down... in memo
  
 Then I got about a 100 errors of undeclared constants and variables from usb_serial.c. Need to look into it later tonight.
 
-Tomorrow, I plan on messing with the 3D printer a bit more and compiling Teacup/aPrinter.
+Tomorrow, I plan on experimenting with the 3D printer a bit more and compiling Teacup/aPrinter.
 
 Until next time...
