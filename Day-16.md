@@ -52,7 +52,7 @@ These steps per meter numbers are pretty important to get the 3D printer moving 
  
 ### A)  For calculating the steps per unit for X and Y axis
                
-1. Figure out your stepper motor's steps per revolution
+**1. Figure out your stepper motor's steps per revolution**
 
 ![Alt Text](images/smotor.jpg)
 
@@ -62,13 +62,13 @@ These steps per meter numbers are pretty important to get the 3D printer moving 
 > 360/1.8 = 200 steps per revolution
          
 
-2. Figure out the number of teeth on your pulleys.
+**2. Figure out the number of teeth on your pulleys.**
 
 ![Alt Text](images/MXL_belt_pulley_18T_5mm_bore_top.jpg)
 
 On the Ordbot, the pulleys have 18 teeth.
  
-3. Figure out the belt pitch -- this is the width of the belt
+**3. Figure out the belt pitch -- this is the width of the belt**
 
 ![Alt Text](images/beltpitch.jpg)
 
@@ -88,7 +88,7 @@ After using these numbers for STEPS_PER_M_X and Y, the 3D printer still wasn't m
   
 ### B)  For calculating the steps per unit for Z axis (if you have threaded rods)
 
-1. Figure out your stepper motor's steps per revolution
+**1. Figure out your stepper motor's steps per revolution**
 
 ![Alt Text](images/smotor.jpg)
 
@@ -97,12 +97,12 @@ After using these numbers for STEPS_PER_M_X and Y, the 3D printer still wasn't m
 * Once your know the step angle, you divide 360 degrees by that angle -- On mine, it would mean:
 > 360/1.8 = 200 steps per revolution.
  
-2) Know your Rod Pitch
+**2) Know your Rod Pitch**
  
 ![Alt Text](images/rod.jpg)
  
  
-Putting it all together:
+**Putting it all together:**
 > The number of steps per meter = (steps per revolution / thread pitch) *  1000
                                                   
  
