@@ -17,9 +17,8 @@ I live and breathe 3D printer settings these days... More below
  
  
 
-Temperature Calibration
 
-![Alt Text](images/temp.jpg)
+Temperature Calibration ![Alt Text](images/temp.jpg)
 In the last blog, I talked about calibrating the steps per unit for each X, Y, Z motors. These past couple of days, I was looking into calibrating the extruder thermistor on the Ordbot. If you look under ThermistorTable.h in Teacup, you'll notice a table of values. There's also an explanation on how to re-calibrate the table of values for your thermistor. Here is what it says there:
  
 You may be able to improve the accuracy of this table in various ways.
