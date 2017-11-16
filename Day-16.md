@@ -48,9 +48,9 @@ In the config file, you will also see:
  
 These steps per meter numbers are pretty important to get the 3D printer moving properly. So yesterday, I spent some time calibrating these numbers.
  
-### Here's what you need to know:
+# Here's what you need to know:
  
-A)  For calculating the steps per unit for X and Y axis
+### A)  For calculating the steps per unit for X and Y axis
                
 1. Figure out your stepper motor's steps per revolution
 
@@ -86,7 +86,7 @@ The Ordbot has a 2.0 mm belt pitch
 After using these numbers for STEPS_PER_M_X and Y, the 3D printer still wasn't moving as nicely as it was moving with the original brain. I figured out why... there's something called microstepping and I have more on this on the next blog post.
  
   
-B)  For calculating the steps per unit for Z axis (if you have threaded rods)
+### B)  For calculating the steps per unit for Z axis (if you have threaded rods)
 
 1. Figure out your stepper motor's steps per revolution
 
