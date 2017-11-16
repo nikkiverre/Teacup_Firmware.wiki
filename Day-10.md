@@ -25,7 +25,9 @@ Once I chose the right baud rate, the 3D printer was responding to the move comm
 Now, it was time to 3D print!!
  
 ![Alt Text](images/repetier1.jpg)  ![Alt Text](images/Untitled2.jpg)
-    1) I loaded the STL file from thingiverse                                                                        2) I sliced the 3D model with Slic3r and it produced G-code for the 3D printer
+1) I loaded the STL file from thingiverse                                                                        
+
+2) I sliced the 3D model with Slic3r and it produced G-code for the 3D printer
  
  
 ![Alt Text](images/Untitled3.jpg)
@@ -34,13 +36,17 @@ Now, it was time to 3D print!!
  
  
 ![Alt Text](images/20140707_145926.jpg) ![Alt Text](images/20140707_150420.jpg) ![Alt Text](images/20140707_151029.jpg)
-             A few mins later... Look at it go!                                                                  Almost there!
+ 
+A few mins later... Look at it go!                                                                  
+
+Almost there!
 
 ![Alt Text](images/20140707_151318.jpg) ![Alt Text](images/20140707_152105.jpg)
                                                                                   All done. Looked kinda promising, huh?           Had some trouble taking it off the printbed...         
                                                                                      
  
-Take 2
+### Take 2
+
 I tried 3D printing this guy for a second time... This time I lowered the Extruder temperature to 195 Celsius from 200 Celsius. And I think it turned out a bit better...
  
 ![Alt Text](images/20140707_192959+(1).jpg)  ![Alt Text](images/20140707_193007.jpg)
