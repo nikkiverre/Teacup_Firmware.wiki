@@ -11,7 +11,7 @@ So this little guy might not be the most precious thing in the world  but he sur
 
 
 
-Today was a super exciting day... I 3D printed a Space Invader keychain that I stumbled upon Thingiverse. I must admit, it's pretty cool watching the 3D printer do its thing. Although it doesn't look perfect, I think it was a good first run. There are SO many settings to configure in Repetier Host, it's going to take a lot of trail and error to get it perfect... and I am looking forward to messing with it.  For the first print, I just wanted to go with something small and simple, and chose the default settings. One thought is to make the printbed and the extruder a bit hotter. 
+Today was a super exciting day... I 3D printed a [Space Invader](http://www.thingiverse.com/thing:5871/#files) keychain that I stumbled upon Thingiverse. I must admit, it's pretty cool watching the 3D printer do its thing. Although it doesn't look perfect, I think it was a good first run. There are SO many settings to configure in Repetier Host, it's going to take a lot of trail and error to get it perfect... and I am looking forward to messing with it.  For the first print, I just wanted to go with something small and simple, and chose the default settings. One thought is to make the printbed and the extruder a bit hotter. 
 
 
 Setting up the Ordbot for its first print
