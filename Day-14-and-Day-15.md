@@ -11,7 +11,7 @@ I began the process of switching out the Ordbot's controller with our Teensy 3.1
 
 
 
-The Brain Swap
+### The Brain Swap
  
 Here is a super useful and awesome diagram I found on http://reprap.org/wiki/RAMPS_1.4
 ![Alt Text](images/ramps1.4.jpg)
