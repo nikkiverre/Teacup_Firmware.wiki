@@ -29,12 +29,13 @@ I know, it's still a bit messy.... but it's a beautiful mess because it's all co
 As a reminder, here is a reference for the Pololu stepper drivers we are using: [Pololu - A4988 Stepper Motor Driver Carrier](http://www.pololu.com/product/1182). I learned today that the key to a smoother movement of the stepper motor is to add micro-stepping. If you look under the "Step and (microstep) Size" from the Polulu link above, you will notice this useful diagram:
  
 ![Alt Text](images/microstep.jpg)
+
 In the picture below, I've highlighted where you can find MS1, MS2, and MS3 on the RAMPS board. For example, if you want quarter microstepping, just place a jumper on MS2 for the respective stepper driver on the RAMPS.
 ![Alt Text](images/ms1.jpg)
 
 The original brain that came with the Ordbot used 1/16 microstep which is why I noticed yesterday that the old movement was a lot smoother than the Teensy/Teacup movement. Well, now it was about to get fixed. Teacup doesn't allow you to go above 40,000 steps per meter. So, we went with quarter Stepping. So remember the calculation from my last blog??
 
->The number of steps per meter = (steps per revolution / number of pulley teeth / belt pitch) * 1000
+>The number of steps per meter = (steps per revolution / # of pulley teeth / belt pitch) * 1000
 >
 >=  (200 / 18 / 2.0) * 1000
 >
@@ -42,7 +43,7 @@ The original brain that came with the Ordbot used 1/16 microstep which is why I 
  
 Since we chose quarter stepping, we multiply 200 by 4, That becomes:
 
->The number of steps per meter = (steps per revolution * microstep / number of pulley teeth / belt pitch) *  1000
+>The number of steps per meter = (steps per revolution * microstep / # of pulley teeth / belt pitch) *  1000
 >
 >=  (200  *  4 / 18 / 2.0) * 1000
 >
