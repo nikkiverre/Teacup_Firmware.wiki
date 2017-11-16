@@ -23,12 +23,12 @@ Again, one thing to note is that you cannot update the baud rate or any printer 
 Once I chose the right baud rate, the 3D printer was responding to the move commands from Repetier Host. Next thing I did was to calibrate the print bed and made sure the filament was extruding properly.
  
 Now, it was time to 3D print!!
- 
+
+1) I loaded the STL file from thingiverse       
 ![Alt Text](images/repetier1.jpg)  ![Alt Text](images/Untitled2.jpg)
-1) I loaded the STL file from thingiverse                                                                        
+                                                                 
 
 2) I sliced the 3D model with Slic3r and it produced G-code for the 3D printer
- 
  
 ![Alt Text](images/Untitled3.jpg)
 
@@ -41,8 +41,8 @@ A few mins later... Look at it go!
 
 
 
-![Alt Text](images/20140707_151318.jpg) ![Alt Text](images/20140707_152105.jpg)
-Almost there!                                                                                  
+![Alt Text](images/20140707_151318.jpg) Almost there! ![Alt Text](images/20140707_152105.jpg)
+                                                                               
 
 All done. Looked kinda promising, huh?           Had some trouble taking it off the printbed...         
                                                                                      
