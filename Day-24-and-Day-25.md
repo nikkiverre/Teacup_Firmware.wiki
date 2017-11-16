@@ -39,7 +39,6 @@ A couple of links I've been using and are useful:
  
  
  
-Tomorrow, more tweaks to Teacup and will start looking into Marlinl
- 
+Tomorrow, more tweaks to Teacup.
  
 Until next time...
