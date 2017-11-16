@@ -26,7 +26,7 @@ I know, it's still a bit messy.... but it's a beautiful mess because it's all co
  
 As a reminder, here is a reference for the Pololu stepper drivers we are using: Pololu - A4988 Stepper Motor Driver Carrier. I learned today that the key to a smoother movement of the stepper motor is to add micro-stepping. If you look under the "Step and (microstep) Size" from the Polulu link above, you will notice this useful diagram:
  
-![Alt Text](images/Untitled (2).jpg)
+![Alt Text](images/microstep.jpg)
 In the picture below, I've highlighted where you can find MS1, MS2, and MS3 on the RAMPS board. For example, if you want quarter microstepping, just place a jumper ![Alt Text](images/Mini-Jumper.jpg) on MS2 for the respective stepper driver on the RAMPS.
 ![Alt Text](images/ms1.jpg)
 
