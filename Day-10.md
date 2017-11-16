@@ -1,17 +1,17 @@
 ![Alt Text](images/20140707_152354.jpg)
  
 So this little guy might not be the most precious thing in the world  but he sure has a lot of personality, don't ya think...?
+
 ![Alt Text](images/20140707_163638.jpg)
 
      
 
 
-
-                     ... and then on the back, he's a mess
-
+... and then on the back, he's a mess
 
 
-Today was a super exciting day... I 3D printed a Space Invader keychain that I stumbled upon Thingiverse. I must admit, it's pretty cool watching the 3D printer do its thing. Although it doesn't look perfect, I think it was a good first run. There are SO many settings to configure in Repetier Host, it's going to take a lot of trail and error to get it perfect... and I am looking forward to messing with it.  For the first print, I just wanted to go with something small and simple, and chose the default settings. One thought is to make the printbed and the extruder a bit hotter. 
+
+Today was a super exciting day... I 3D printed a [Space Invader](http://www.thingiverse.com/thing:5871/#files) keychain that I stumbled upon Thingiverse. I must admit, it's pretty cool watching the 3D printer do its thing. Although it doesn't look perfect, I think it was a good first run. There are SO many settings to configure in Repetier Host, it's going to take a lot of trail and error to get it perfect... and I am looking forward to experimenting with it.  For the first print, I just wanted to go with something small and simple, and chose the default settings. One thought is to make the printbed and the extruder a bit hotter. 
 
 
 Setting up the Ordbot for its first print
@@ -23,24 +23,34 @@ Again, one thing to note is that you cannot update the baud rate or any printer 
 Once I chose the right baud rate, the 3D printer was responding to the move commands from Repetier Host. Next thing I did was to calibrate the print bed and made sure the filament was extruding properly.
  
 Now, it was time to 3D print!!
- 
-![Alt Text](images/Untitled (1).jpg)  ![Alt Text](images/Untitled2.jpg)
-    1) I loaded the STL file from thingiverse                                                                        2) I sliced the 3D model with Slic3r and it produced G-code for the 3D printer
- 
- 
-![Alt Text](images/Untitled3.jpg)
+
+1) I loaded the STL file from thingiverse       
+![Alt Text](images/repetier1.jpg) 
+
+2) I sliced the 3D model with Slic3r and it produced G-code for the 3D printer ![Alt Text](images/Untitled2.jpg)
+                                                                 
 
 3) Lastly, I clicked "Heat Printbed" and "Heat Extruder" and "Run Job". The printbed temp was set to 55 degrees Celsius and the extruder temp was set to 200 degrees Celsius
  
+![Alt Text](images/Untitled3.jpg)
+
+
+ A few mins later... Look at it go!           
  
 ![Alt Text](images/20140707_145926.jpg) ![Alt Text](images/20140707_150420.jpg) ![Alt Text](images/20140707_151029.jpg)
-             A few mins later... Look at it go!                                                                  Almost there!
+ 
+                                                       
 
-![Alt Text](images/20140707_151318.jpg) ![Alt Text](images/20140707_152105.jpg)
-                                                                                  All done. Looked kinda promising, huh?           Had some trouble taking it off the printbed...         
+
+
+![Alt Text](images/20140707_151318.jpg) Almost there! ![Alt Text](images/20140707_152105.jpg)
+                                                                               
+
+All done. Looked kinda promising, huh?           Had some trouble taking it off the printbed...         
                                                                                      
  
-Take 2
+### Take 2
+
 I tried 3D printing this guy for a second time... This time I lowered the Extruder temperature to 195 Celsius from 200 Celsius. And I think it turned out a bit better...
  
 ![Alt Text](images/20140707_192959+(1).jpg)  ![Alt Text](images/20140707_193007.jpg)

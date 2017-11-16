@@ -8,12 +8,13 @@ I am not bragging but my friends thought I was pretty cool back in my middle sch
  
 
 
-Eventually, we are going to have to dissemble the brains of the Ordbot so we can test out our Teensy 3D printer controller on it... But until then, I thought I would have a little fun with the Ordbot. So I rolled up my sleeves, screwed a couple of things, plugged a few wires, and got the finished result as shown on the right -> -> beautiful, right?
+Eventually, we are going to have to disassemble the brains of the Ordbot so we can test out our Teensy 3D printer controller on it... But until then, I thought I would have a little fun with the Ordbot. So I rolled up my sleeves, screwed a couple of things, plugged a few wires, and got the finished result as shown above. Beautiful, right?
 
 
  
  
 Now, all I needed to do was to plug in the power, use Repetier Host to control the Ordbot, and watch it do its thing. Except...
+
 ![Alt Text](images/20140703_170906.jpg)
 
 
