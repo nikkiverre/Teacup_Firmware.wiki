@@ -9,7 +9,11 @@ Isn't it beautiful???? Today is super exciting because our Teensy/Teacup brain w
 
 
 
-![Alt Text](images/20140812_144650.jpg) ![Alt Text](images/20140812_144732.jpg) ![Alt Text](images/20140812_145624.jpg)3D printing with Teensy/Teacup
+![Alt Text](images/20140812_144650.jpg) ![Alt Text](images/20140812_144732.jpg) 
+
+# 3D printing with Teensy/Teacup
+
+![Alt Text](images/20140812_145624.jpg)
  
 In the last blog, I talked about how there were a lot of blobs  during the print which was preventing our Ordbot to finish a job. Here's what I tried to fix that issue:
 1) I enabled LOOKAHEAD in the Teaup config file.
