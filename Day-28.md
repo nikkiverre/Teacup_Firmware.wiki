@@ -67,14 +67,11 @@ Remember our space invader prints with the original brain?? I took a picture to 
 
 
 
-![Alt Text](images/20140812_153406.jpg)
- 
-![Alt Text](images/20140812_162727.jpg)
+
  
 One of the next things on my agenda is to clean up the Teensy/RAMPS setup...
  
 
-Errr.... maybe it should be that I clean up my desk first... nah! 
 
 
 
