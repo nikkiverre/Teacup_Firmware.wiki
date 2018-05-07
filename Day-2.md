@@ -2,7 +2,7 @@ Day 2
 
 ![Alt Text](images/riptee.png) 
 
-R.I.P Teensy.... Just when I was gettin attached to this little guy, he's toast. No smoke or fire or anything, thank goodness. Just a bruised finger. Anyway, more on this later...
+R.I.P Teensy.... Just when I was getting attached to this little guy, he's toast. No smoke or fire or anything, thank goodness. Just a bruised finger. Anyway, more on this later...
 
 # **Software**:
 
